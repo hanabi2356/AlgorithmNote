@@ -1,5 +1,6 @@
 #include "BST.h"
 #include <iostream>
+#include "Heap.h"
 
 BST::BST() : m_root(nullptr)
 {
@@ -11,10 +12,13 @@ BST::~BST()
 }
 
 
+
 void BST::Insert(int value)
 {
     m_root = Insert(m_root, value);
 }
+
+
 
 Node* BST::Insert(Node* node, int value)
 {
