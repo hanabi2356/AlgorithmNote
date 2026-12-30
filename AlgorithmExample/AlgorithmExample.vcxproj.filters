@@ -16,6 +16,9 @@
     <Filter Include="Tree">
       <UniqueIdentifier>{1f64825d-ce48-4da5-bf91-04b96b98068d}</UniqueIdentifier>
     </Filter>
+    <Filter Include="Graph">
+      <UniqueIdentifier>{c9870271-0cc0-4d76-acb6-28bd5261d58f}</UniqueIdentifier>
+    </Filter>
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="BST.cpp">
@@ -24,6 +27,9 @@
     <ClCompile Include="Heap.cpp">
       <Filter>Tree</Filter>
     </ClCompile>
+    <ClCompile Include="Graph.cpp">
+      <Filter>Graph</Filter>
+    </ClCompile>
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="BST.h">
@@ -31,6 +37,9 @@
     </ClInclude>
     <ClInclude Include="Heap.h">
       <Filter>Tree</Filter>
+    </ClInclude>
+    <ClInclude Include="Graph.h">
+      <Filter>Graph</Filter>
     </ClInclude>
   </ItemGroup>
 </Project>
